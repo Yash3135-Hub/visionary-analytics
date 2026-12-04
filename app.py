@@ -173,8 +173,13 @@ with st.sidebar:
                 "text-align": "left", 
                 "margin": "4px", 
                 "border-radius": "8px",
+<<<<<<< HEAD
                 "color": "#ffffff",       
                 "opacity": "1.0"           
+=======
+                "color": "#ffffff",        # Bright White color for unselected items
+                "opacity": "1.0"           # Removed dull dimming effect
+>>>>>>> 85368a1a9ad22d0ee1810bcf9ee77ba681b34c15
             },
             "nav-link-selected": {"background-color": "#1F6FEB", "color": "#ffffff"}
         }
