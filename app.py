@@ -57,25 +57,25 @@ def show_help_modal():
     # SECTION 1: END-TO-END WORKFLOW
     st.markdown("### 🔄 1. Complete Workflow")
     st.markdown("""
-    1. **🔑 Authentication & Account Security**
-       * User Login & Registration System (SQLite Backend).
-       * **Security:** Failed attempts par account auto-lock hota hai aur Forgot Password par OTP email send hota hai.
+1. **🔑 Authentication & Account Security**
+  - User Login & Registration System (SQLite Backend).
+  - **Security:** Failed attempts par account auto-lock hota hai aur Forgot Password par OTP email send hota hai.
 
-    2. **📊 Data Analysis & Visualization (`Dashboard`)**
-       * Sales Excel file (`.xlsx`) upload karein.
-       * Instant KPIs, Interactive Plotly Visual Charts, Correlation Heatmaps dekhein aur PDF Report download karein.
+2. **📊 Data Analysis & Visualization (`Dashboard`)**
+- Sales Excel file (`.xlsx`) upload karein.
+  - Instant KPIs, Interactive Plotly Visual Charts, Correlation Heatmaps dekhein aur PDF Report download karein.
 
-    3. **📈 Sales Prediction (`Prediction`)**
-       * Machine Learning (`scikit-learn` Linear Regression) ke sath numerical variables choose karke future values forecast karein.
+3. **📈 Sales Prediction (`Prediction`)**
+- Machine Learning (`scikit-learn` Linear Regression) ke sath numerical variables choose karke future values forecast karein.
 
-    4. **💹 Live Financial Intelligence (`Stock Market`)**
-       * Yahoo Finance (`yfinance`) se live stocks ka data aur Google Gemini AI se auto-generated financial summaries payein.
+4. **💹 Live Financial Intelligence (`Stock Market`)**
+- Yahoo Finance (`yfinance`) se live stocks ka data aur Google Gemini AI se auto-generated financial summaries payein.
 
-    5. **👤 User Profile & History (`Profile`)**
-       * Profile details dekhein, Password change karein aur apni Upload History manage/clear karein.
+5. **👤 User Profile & History (`Profile`)**
+- Profile details dekhein, Password change karein aur apni Upload History manage/clear karein.
 
-    6. **🛡️ Admin Dashboard (`Admin Panel`)**
-       * Admin roles platform-wide users aur unki file upload history ko track & audit kar sakte hain.
+6. **🛡️ Admin Dashboard (`Admin Panel`)**
+- Admin roles platform-wide users aur unki file upload history ko track & audit kar sakte hain.
     """)
 
     st.divider()
@@ -85,20 +85,20 @@ def show_help_modal():
 
     with st.expander("🔐 Authentication & Security", expanded=False):
         st.write("""
-        * **Login/Signup:** Passwords SHA-256 hash format me securely store hote hain.
-        * **Account Recovery:** 6-digit OTP mail par receive hota hai password reset ke liye.
+- **Login/Signup:** Passwords SHA-256 hash format me securely store hote hain.
+- **Account Recovery:** 6-digit OTP mail par receive hota hai password reset ke liye.
         """)
 
     with st.expander("📊 Dashboard & PDF Report Generation", expanded=False):
         st.write("""
-        * **Data Processing:** Excel sheet se total sales, average, and row counts calculate hote hain.
-        * **PDF Export:** `fpdf` library se dynamically summary report download hoti hai.
+- **Data Processing:** Excel sheet se total sales, average, and row counts calculate hote hain.
+- **PDF Export:** `fpdf` library se dynamically summary report download hoti hai.
         """)
 
     with st.expander("🔮 ML Predictions & AI Stock Analysis", expanded=False):
         st.write("""
-        * **ML Model:** Linear Regression engine independent ($X$) aur dependent ($Y$) variables par fit hota hai.
-        * **Gemini AI:** Live stock graphs ke trend ko natural language summary me translate karta hai.
+- **ML Model:** Linear Regression engine independent ($X$) aur dependent ($Y$) variables par fit hota hai.
+- **Gemini AI:** Live stock graphs ke trend ko natural language summary me translate karta hai.
         """)
 
     st.divider()
@@ -169,17 +169,12 @@ with st.sidebar:
             "container": {"padding": "5px", "background-color": "#161B22"},
             "icon": {"color": "#FF4B4B", "font-size": "18px"},
             "nav-link": {
-                "font-size": "16px", 
-                "text-align": "left", 
-                "margin": "4px", 
+                "font-size": "16px",
+                "text-align": "left",
+                "margin": "4px",
                 "border-radius": "8px",
-<<<<<<< HEAD
-                "color": "#ffffff",       
-                "opacity": "1.0"           
-=======
-                "color": "#ffffff",        # Bright White color for unselected items
-                "opacity": "1.0"           # Removed dull dimming effect
->>>>>>> 85368a1a9ad22d0ee1810bcf9ee77ba681b34c15
+                "color": "#ffffff",
+                "opacity": "1.0"
             },
             "nav-link-selected": {"background-color": "#1F6FEB", "color": "#ffffff"}
         }
